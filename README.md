@@ -18,6 +18,16 @@ they share the `/train` command.
 
 **Not yet tested in game.**
 
+## Install
+Not on ESOUI yet. From GitHub, clone it with its submodule straight into your AddOns folder, under
+the addon's name:
+```
+cd "Documents/Elder Scrolls Online/live/AddOns"
+git clone --recurse-submodules https://github.com/mounirlamouri/eso-provisioning-trainer ProvisioningTrainer
+```
+GitHub's "Download ZIP" leaves out the `core/` folder, so the addon would not load. To update:
+`git pull --recurse-submodules`.
+
 ## Commands
 `/provtrain <command>`, or `/train prov <command>` (with only this Trainer installed, or at a
 cooking fire, `/train <command>`). If another addon already uses `/train`, this uses `/trainer` and
@@ -51,7 +61,12 @@ to 30%). Crafts you make are measured, saved for your account without the bonus,
 built-in values.
 
 ## Dependencies
-**LibPrice**, **LibCharacterKnowledge**.
+**LibPrice**, and at least one price addon for it to read (Tamriel Trade Centre, Master Merchant or
+Arkadius Trade Tools); **LibCharacterKnowledge**.
+
+## Limits
+- Not yet tested in game.
+- PC only; messages in English. Settings are chat commands (`/provtrain set`); no settings panel.
 
 ## Development
 The shared code is the [`core/` submodule](https://github.com/mounirlamouri/eso-trainer-core).
