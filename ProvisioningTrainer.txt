@@ -1,0 +1,30 @@
+## Title: Provisioning Trainer
+## Author: mounir
+## Version: 0.1.0
+## AddOnVersion: 100
+## APIVersion: 101051
+## Description: Levels Provisioning to 50 the cheapest way: plans recipes across every passive breakpoint, prices ingredients with LibPrice, finds the recipes to buy, crafts at the cooking fire and spends the skill points.
+## SavedVariables: ProvisioningTrainer_SV
+## DependsOn: LibPrice>=70530 LibCharacterKnowledge
+
+Namespace.lua
+core/Core.lua
+core/logic/Planner.lua
+core/logic/XpModel.lua
+core/logic/Report.lua
+core/logic/SharedSlash.lua
+core/Prices.lua
+core/Skill.lua
+core/Bonus.lua
+core/Inventory.lua
+core/Settings.lua
+core/Window.lua
+core/Runner.lua
+core/Commands.lua
+Logic/Candidates.lua
+XpDefaults.lua
+Catalogue.lua
+Store.lua
+Game.lua
+Main.lua
+bindings.xml
