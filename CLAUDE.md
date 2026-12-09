@@ -15,6 +15,11 @@ py -3 core/tools/import_xp.py        # compare saved XP samples with XpDefaults.
 A core change: commit it in eso-trainer-core, then `git -C core pull` here and commit the new
 submodule pointer (and in the other addon repos).
 
+## Commands (players)
+`/provtrain` or the shared `/train` (`/train prov ...`): plan [rank], buy [rank], start [rank], info,
+price, set, plus shop (recipes to buy by merchant), buy-here (at a merchant), learn, vendors.
+Settings: the core ones plus buyRecipes, autoLearn, offerToBuy.
+
 ## Rules
 - `Namespace.lua` sets `TrainerCore_Target`; `Main.lua` clears it. Manifest order matters; the test
   harness and the build read the manifest, so there is no second file list.
@@ -32,4 +37,6 @@ submodule pointer (and in the other addon repos).
   functions; `UseItem` is protected, so recipes are learned with `CallSecureProtected("UseItem", ...)`.
 
 ## Status
-Not yet run in game. The user wants to review its commands (shop, buy-here, learn, vendors) next.
+Not yet run in game. Next planned step (2026-12-09): review its own commands (shop, buy-here, learn,
+vendors) the way /alchtrain's were trimmed, then test it in game like Alchemy Trainer (target rank,
+plan from a low rank, logs via LibDebugLogger), then publish on ESOUI the same way.
