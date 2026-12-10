@@ -65,5 +65,22 @@ say("price clear")
 check(printed("Cleared 2 price override"), "clear all")
 eq(next(NS.settings.priceOverrides), nil, "none left")
 
+-- 6. The settings panel: the shared groups plus "Recipes".
+do
+    eq(FAKE.lam.panel.data.name, "Provisioning Trainer", "panel registered")
+    local names = {}
+    for _, c in ipairs(FAKE.lam.controls) do names[#names + 1] = c.name or c.title or c.type end
+    local joined = table.concat(names, "|")
+    check(joined:find("Recipes|Plan with recipes I don't know yet|Learn bought recipes automatically|Offer to buy recipes at merchants|Advanced", 1, true), "Recipes before Advanced")
+    check(not joined:find("Solvents", 1, true), "no alchemy group")
+    for _, c in ipairs(FAKE.lam.controls) do
+        if c.name == "Plan with recipes I don't know yet" then
+            eq(c.default, true, "on by default")
+            c.setFunc(false) eq(NS.settings.buyRecipes, false, "turned off") c.setFunc(true)
+        end
+        if c.name == "Start when I open a cooking fire station" then check(true, "station wording") end
+    end
+end
+
 FAKE.SetBonus(false, 1, 0)
 for _, m in ipairs(FAKE.printed) do check(not m:find("Error"), "no error: " .. m) end

@@ -46,7 +46,8 @@ says so once after login.
 | `learn` | learn unknown recipes in your bags |
 | `vendors` | merchants seen selling recipes |
 
-Settings: `spendPoints` (default true), `autoStart`, `ownedValue 0..1`, `batchSize`, `minFreeSlots`,
+Settings are in Settings > Addons > Provisioning Trainer when LibAddonMenu-2.0 is installed, or with
+`set`: `spendPoints` (default true), `autoStart`, `ownedValue 0..1`, `batchSize`, `minFreeSlots`,
 `maxUnitPrice`, `buyRecipes`, `autoLearn`, `offerToBuy`.
 
 ## Where the XP values come from
@@ -62,11 +63,12 @@ built-in values.
 
 ## Dependencies
 **LibPrice**, and at least one price addon for it to read (Tamriel Trade Centre, Master Merchant or
-Arkadius Trade Tools); **LibCharacterKnowledge**.
+Arkadius Trade Tools); **LibCharacterKnowledge**. Optional: LibAddonMenu-2.0 (the settings panel),
+LibDebugLogger.
 
 ## Limits
 - Not yet tested in game.
-- PC only; messages in English. Settings are chat commands (`/provtrain set`); no settings panel.
+- PC only; messages in English.
 
 ## Development
 The shared code is the [`core/` submodule](https://github.com/mounirlamouri/eso-trainer-core).

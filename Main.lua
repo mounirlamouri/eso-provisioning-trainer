@@ -15,6 +15,21 @@ local ADDON_SPECS = {
     offerToBuy = { type = "boolean", help = "offer to buy needed recipes when talking to a merchant" },
 }
 
+-- This addon's own group in the settings panel (core/Panel.lua places it before "Advanced").
+NS.panelExtras = {
+    { type = "header", name = "Recipes" },
+    { type = "checkbox", name = "Plan with recipes I don't know yet",
+      tooltip = "They are bought once, from a merchant or a guild trader, when that is cheaper overall.",
+      getFunc = function() return NS.settings.buyRecipes end, setFunc = function(v) NS.settings.buyRecipes = v end,
+      default = ADDON_DEFAULTS.buyRecipes },
+    { type = "checkbox", name = "Learn bought recipes automatically",
+      getFunc = function() return NS.settings.autoLearn end, setFunc = function(v) NS.settings.autoLearn = v end,
+      default = ADDON_DEFAULTS.autoLearn },
+    { type = "checkbox", name = "Offer to buy recipes at merchants",
+      getFunc = function() return NS.settings.offerToBuy end, setFunc = function(v) NS.settings.offerToBuy = v end,
+      default = ADDON_DEFAULTS.offerToBuy },
+}
+
 NS.extraCommands = {
     shop = { help = "recipes to buy, grouped by merchant", fn = function()
         for _, l in ipairs(NS.Game.ShopLines()) do NS.Core.Print(l) end
