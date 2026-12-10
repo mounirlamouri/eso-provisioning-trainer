@@ -28,6 +28,11 @@ git clone --recurse-submodules https://github.com/mounirlamouri/eso-provisioning
 GitHub's "Download ZIP" leaves out the `core/` folder, so the addon would not load. To update:
 `git pull --recurse-submodules`.
 
+Not being on ESOUI, it can't be installed by an addon manager yet, but the libraries it needs can:
+install LibPrice, LibCharacterKnowledge and a price addon (Tamriel Trade Centre, Master Merchant or
+Arkadius Trade Tools) with [Grimoire](https://github.com/mounirlamouri/grimoire#installation), an
+open-source addon manager for ESO, or by hand from ESOUI.
+
 ## Commands
 `/provtrain <command>`, or `/train prov <command>` (with only this Trainer installed, or at a
 cooking fire, `/train <command>`). If another addon already uses `/train`, this uses `/trainer` and
