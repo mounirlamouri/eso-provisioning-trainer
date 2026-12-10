@@ -29,4 +29,3 @@ Catalogue.lua
 Store.lua
 Game.lua
 Main.lua
-bindings.xml

@@ -8,6 +8,7 @@ ProvisioningTrainer = {
     stationName = "cooking fire",
     craftingType = CRAFTING_TYPE_PROVISIONING,
     craftFunctionName = "CraftProvisionerItem",
+    stationScene = "provisioner",
     savedVariables = "ProvisioningTrainer_SV",
 }
 TrainerCore_Target = ProvisioningTrainer

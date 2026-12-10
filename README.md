@@ -37,7 +37,7 @@ says so once after login.
 |---|---|
 | `plan [rank]` | the plan rank by rank, its cost, and what to check before starting, in a window; totals in chat. A rank sets where plans and `start` stop for this session; `plan 50` resets it |
 | `buy [rank]` | shopping list: what to buy and what comes from your stock |
-| `start [rank]` | level up at the cooking fire, stopping at `rank` if given (also a keybind: Controls → Provisioning Trainer). Leaving the fire stops it |
+| `start [rank]` | level up at the cooking fire, stopping at `rank` if given (also the **Start levelling** button at the bottom of the cooking fire). Leaving the fire stops it |
 | `info` | your inspiration bonus, XP per dish level, and what the game reports |
 | `price` | list price overrides; `price <item>` shows the price used; `price <item> <gold>` sets one, `price <item> clear` removes it, `price clear` removes them all |
 | `set [name value]` | settings (no arguments lists them) |

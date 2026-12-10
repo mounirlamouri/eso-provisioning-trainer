@@ -61,8 +61,12 @@ while FAKE.Rank() < 50 and rounds < 60 do
     buyShoppingList()
     FAKE.station = CRAFTING_TYPE_PROVISIONING
     FAKE.Fire(EVENT_CRAFTING_STATION_INTERACT, CRAFTING_TYPE_PROVISIONING, false)
-    SLASH_COMMANDS["/provtrain"]("start")
+    FAKE.ShowScene("provisioner") -- started with the fire's Start levelling button
+    local button = FAKE.Button("UI_SHORTCUT_TERTIARY")
+    check(button ~= nil, "the fire shows a Start levelling button")
+    if button then button.Press() end
     FAKE.Drain()
+    FAKE.HideScene("provisioner")
     FAKE.station = 0
     if FAKE.Rank() < 50 then visitMerchant() end
 end
