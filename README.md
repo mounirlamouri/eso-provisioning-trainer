@@ -4,7 +4,7 @@ An Elder Scrolls Online (PC) addon that levels Provisioning to 50 as cheaply as 
 
 - **Plans the cheapest route:** for each stretch between Recipe Improvement / Recipe Quality
   breakpoints, the cheapest recipe, priced through LibPrice (Tamriel Trade Centre first, then Arkadius
-  Trade Tools, then Master Merchant). It counts the price of recipes you would have to buy.
+  Trade Tools, then Master Merchant; or Master Merchant first, a setting). It counts the price of recipes you would have to buy.
 - **Finds the recipes:** groups the recipes to buy by merchant, visiting as few as possible, buys
   them when you talk to the merchant, and learns them.
 - **Shows the plan and its cost anywhere,** with a shopping list, before you go to a cooking fire.
