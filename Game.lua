@@ -242,7 +242,7 @@ function Game.XpLines()
     for _, key in ipairs(NS.xpModel:Keys()) do
         local xp, info = NS.xpModel:Get(key)
         if xp then
-            local how = info.builtIn and "built-in" or string.format("%d crafts", info.n)
+            local how = info.builtIn and "built-in" or string.format(info.n == 1 and "%d craft" or "%d crafts", info.n)
             lines[#lines + 1] = string.format("  %s: %s (%s%s)", key, Core.FormatNumber(xp), how,
                 info.rank and string.format(", at rank %d", info.rank) or "")
         end
